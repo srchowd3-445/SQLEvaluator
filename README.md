@@ -122,8 +122,6 @@ summary fields are:
 - `avg_pred_confidence`: mean model confidence, on a 0–1 scale.
 - `avg_row_jaccard`: soft row-level intersection-over-union.
 
-To present eEM, eF1, AST, or confidence as percentages, multiply by 100.
-Exact execution match is calculated over question pairs for which both the
-predicted and ground-truth SQL execute successfully.
+
 
 
